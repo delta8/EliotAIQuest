@@ -3988,24 +3988,65 @@ setInterval(countdown, 500);</pre>
         <div class="spane active" data-pane="agenda">
           <div class="agenda-block">
             <div class="agenda-step">
-              <span class="agenda-tag">01 // Where the Spec Stands</span>
+              <span class="agenda-tag">01 // What Do You Remember? (the whole quest so far)</span>
+              <p style="color:var(--muted); font-size:15px; margin-bottom:6px;">Go down the list. Eliot says what each one means in his own words. Tap a term to see the answer.</p>
+              <div class="rv-grid">
+                <div class="rv-col"><div class="rv-head c-y">Session 1 · What is AI?</div>
+                  <details class="rv"><summary>Artificial + Intelligence</summary><p>Made by people, not nature; the ability to take in information, learn, adapt and solve problems. And humans are still required: AI has no common sense, empathy or gut feeling.</p></details>
+                  <details class="rv"><summary>Human Engagement</summary><p>AI needs human directors, coders and judges. It's a tool you steer, not a brain you obey.</p></details>
+                  <details class="rv"><summary>Predicting from the past</summary><p>Like guessing who wins a match: you look at past games, weather, injuries. AI predicts from mountains of past examples.</p></details>
+                  <details class="rv"><summary>Environmental Impact</summary><p>Every AI answer costs electricity and water somewhere. Use it on purpose, not for everything.</p></details>
+                </div>
+                <div class="rv-col"><div class="rv-head c-c">Session 2 · How Machines Learn</div>
+                  <details class="rv"><summary>Stochastic / Dynamic</summary><p>Same question, different answer. AI picks one likely word at a time like pulling marbles from a jar, so it's never exactly the same twice.</p></details>
+                  <details class="rv"><summary>Sample Size</summary><p>A handful of 5 marbles lies; a handful of 60 almost never does. More examples = steadier guesses. (Remember 4 kicks vs 40.)</p></details>
+                  <details class="rv"><summary>Feather Detective</summary><p>A machine that shows its clues, changes its answer when a clue changes, and says "I can't tell yet." Good AI should do all three.</p></details>
+                </div>
+                <div class="rv-col"><div class="rv-head c-g">Session 3 · The Art of the Prompt</div>
+                  <details class="rv"><summary>Specifications: 4 levers</summary><p><b>Role</b> (who is the AI being?), <b>Task</b> (what exactly?), <b>Constraints</b> (the rules and limits), <b>Format</b> (what shape should the answer be?). Vague in, generic out.</p></details>
+                  <details class="rv"><summary>Web app vs. App Store</summary><p>Our path: one HTML file, free, shareable instantly, runs on any device. The App Store path costs money and takes months.</p></details>
+                </div>
+                <div class="rv-col"><div class="rv-head c-m">Sessions 4 &amp; 5 · Training</div>
+                  <details class="rv"><summary>Guess → Check → Nudge</summary><p>A machine learns by being wrong. Guess, find out, change a tiny bit, repeat hundreds of times. Nobody types the rule in.</p></details>
+                  <details class="rv"><summary>Clues &amp; how much they count</summary><p>Distance, angle, goalie (or distance and noise for Biscuit). Each clue gets a weight: how much it matters. The weights <i>are</i> the rule.</p></details>
+                  <details class="rv"><summary>Cups &amp; Beads</summary><p>Four cups = the machine's memory. Right guess: add a bead. Wrong: bead out, two of the true colour in. The cups fill up with the truth.</p></details>
+                  <details class="rv"><summary>Draw the Line</summary><p>Every past call is a dot. One line splits COMES from IGNORES and can answer calls it's never seen. A neuron is a line that nudges when it's wrong; a network is thousands of them.</p></details>
+                  <details class="rv"><summary>Luck is in the data</summary><p>Even a good rule gets some wrong, because Biscuit is a puppy. Stochastic, again.</p></details>
+                </div>
+                <div class="rv-col"><div class="rv-head c-v">Session 7 · Making It Do Things</div>
+                  <details class="rv"><summary>HTML, CSS, JavaScript</summary><p>HTML is the body (tags like <code>&lt;button&gt;</code>), CSS is the clothes, JavaScript is the muscles. JS lives in a <code>&lt;script&gt;</code> tag.</p></details>
+                  <details class="rv"><summary>Variable</summary><p>A box with a name. <code>var score = 0;</code> makes it; <code>score = score + 10;</code> changes it. Capital letters matter.</p></details>
+                  <details class="rv"><summary>Function &amp; listener</summary><p>A function is a recipe you can run again. <code>addEventListener("click", …)</code> hands a function to a button and waits for the player.</p></details>
+                  <details class="rv"><summary>if, = vs ==</summary><p><code>if</code> asks a yes/no question. One <code>=</code> puts something in a box; two <code>==</code> asks if they match.</p></details>
+                  <details class="rv"><summary>Change the numbers</summary><p>Read the top of the file, find the named numbers, make the game yours. The habit that carries the capstone.</p></details>
+                  <details class="rv"><summary>Reading an error</summary><p>The red line says what and roughly where. "Not defined" = a spelling. "Unexpected end of input" = a missing <code>}</code>. Fix one thing, run again.</p></details>
+                </div>
+                <div class="rv-col"><div class="rv-head c-y">Session 8 · AI as Coding Partner</div>
+                  <details class="rv"><summary>The spec</summary><p>Nine boxes: name, pitch, player, controls, rules, look, three must-haves, nice-to-haves, NOT in this game. The plan you hand to a builder.</p></details>
+                  <details class="rv"><summary>Must-haves vs nice-to-haves</summary><p>Three things that make it a game get built first. Everything else waits. Most games ship with zero nice-to-haves.</p></details>
+                  <details class="rv"><summary>The loop with Gemini</summary><p>Play it. Pick ONE thing wrong. Ask for that one change. Paste, run, repeat. You're the driver; Gemini is the mechanic.</p></details>
+                </div>
+              </div>
+            </div>
+            <div class="agenda-step">
+              <span class="agenda-tag">02 // Where the Spec Stands</span>
               <p>Eliot's spec so far: <b>Sky Brawler</b>. A squirrel in a red cape (Furl the Squirrel), flying and collecting red gems and coins in the air to trade for rewards. A joystick on the left (white), and on the right a speed-burst button (green), a shoot-from-the-paw button (red), and a shield button. Four of nine boxes filled.</p>
             </div>
             <div class="agenda-step">
-              <span class="agenda-tag">02 // Finish the Spec (25 min)</span>
+              <span class="agenda-tag">03 // Finish the Spec (25 min)</span>
               <p>Rules (points, lives, timer, win and lose), the Look, the three Must-Haves, Nice-to-Haves, and NOT in this game. The must-haves are the big one: with one session left after today, pick the three things that make it a game.</p>
               <p style="margin-top:8px;"><b>A scoping talk to have out loud:</b> a joystick plus three buttons is four controls. Treat Dash had one. What's the <i>one</i> control that makes Sky Brawler fun? Build that first; the rest are nice-to-haves.</p>
             </div>
             <div class="agenda-step">
-              <span class="agenda-tag">03 // Role · Task · Constraints · Format (10 min)</span>
+              <span class="agenda-tag">04 // Role · Task · Constraints · Format (10 min)</span>
               <p>The <b>Gemini Prompt</b> tab lays the spec out in the four levers. Read each one aloud and ask: would a stranger know what to build from this? Then copy it.</p>
             </div>
             <div class="agenda-step">
-              <span class="agenda-tag">04 // Build It with Gemini (45 min)</span>
+              <span class="agenda-tag">05 // Build It with Gemini (45 min)</span>
               <p>Paste the prompt into Gemini. Paste the file it gives you into <b>Build It</b> and press Run. Then the loop: play it, pick <b>one</b> thing to change, ask Gemini for that one change, paste, run. As many times as the clock allows.</p>
             </div>
             <div class="agenda-step">
-              <span class="agenda-tag">05 // Say It Back</span>
+              <span class="agenda-tag">06 // Say It Back</span>
               <p>Eliot: which lever did the most work in the prompt? What did Gemini get wrong, and how did you know?</p>
             </div>
           </div>
